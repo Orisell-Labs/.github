@@ -57,11 +57,10 @@ A theme language of our own: small, readable, and escaped by default.
 | **Test stores** | Developer sandbox stores with demo data, where emails are captured and payments are pretend |
 | **Many languages** | Translation files and right-to-left support |
 
-## Start in three steps
+## Start in two steps
 
-1. **Ask for an invitation.** Orisell is open by invitation for now: write to [hello@orisell.com](mailto:hello@orisell.com) for an access code and tell us you build themes.
-2. **Make a sandbox store** at [admin.orisell.com/developers](https://admin.orisell.com/developers).
-3. **Copy the [starter theme](https://github.com/Orisell-Labs/starter-theme)** and follow the [tutorial](https://github.com/Orisell-Labs/theme-docs/blob/main/docs/14-tutorial.md).
+1. **Make a sandbox store** at [admin.orisell.com/developers](https://admin.orisell.com/developers).
+2. **Copy the [starter theme](https://github.com/Orisell-Labs/starter-theme)** and follow the [tutorial](https://github.com/Orisell-Labs/theme-docs/blob/main/docs/14-tutorial.md).
 
 <div align="center">
 
