@@ -22,7 +22,7 @@ You write HTML, CSS and a little JavaScript. We handle the shop: cart, checkout,
 
 ## A taste of it
 
-Themes are written in Orilet, the Orisell template language: small, readable, and escaped by default.
+Themes are written in Orilet (Orisell Language for Expressive Templates), the Orisell template language: small, readable, and escaped by default.
 
 ```html
 <ul class="products">
