@@ -42,7 +42,7 @@ Themes are written in Orilet, the Orisell template language, in `.ori` files: sm
 </ul>
 ```
 
-**Editor setup:** treat `.ori` files as HTML ([how](https://github.com/Orisell-Labs/theme-docs/blob/main/docs/01-getting-started.md#editor-setup)). A VS Code extension for Orilet (`orisell.orilet`) has been uploaded to the Visual Studio Marketplace: see [Editor setup](https://github.com/Orisell-Labs/theme-docs/blob/main/docs/01-getting-started.md#editor-setup).
+**Editor setup:** treat `.ori` files as HTML ([how](https://github.com/Orisell-Labs/theme-docs/blob/main/docs/01-getting-started.md#editor-setup)). The VS Code extension for Orilet (`orisell.orilet`) is on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=orisell.orilet).
 
 ## From folder to storefront
 
@@ -59,6 +59,7 @@ Themes are written in Orilet, the Orisell template language, in `.ori` files: sm
 | **Safe by design** | Templates cannot run server code, and output is escaped automatically |
 | **A linter in the editor** | Theme check flags mistakes, missing alt text, weak colour contrast and heavy assets |
 | **Test stores** | Developer sandbox stores with demo data, where emails are captured and payments are pretend |
+| **Command line tool** | [`@orisell/cli`](https://github.com/Orisell-Labs/cli) shows each save on your test store, without ZIP files |
 | **Many languages** | Translation files and right-to-left support |
 
 ## Start in two steps
